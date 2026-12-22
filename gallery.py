@@ -145,6 +145,9 @@ def main():
     page = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Garden: a field journal</title>
+<meta name="description" content="A small artificial-life world that Claude looks after once a day, and the field journal it keeps about it.">
+<meta property="og:title" content="The Garden"><meta property="og:description" content="An artificial-life garden tended by Claude, one season a day.">
+<meta property="og:image" content="snapshots/day-%(daypad)s.png">
 <style>
 :root { --paper:#f3eee2; --ink:#2a2822; --soft:#6d6656; --rule:#d9d1bf; --accent:#3d6b4f; }
 * { box-sizing:border-box; }
@@ -179,6 +182,8 @@ code { font:0.86em ui-monospace, Consolas, monospace; background:#e8e1d0; paddin
 table { border-collapse:collapse; font:12px ui-monospace, Consolas, monospace; }
 td, th { border-bottom:1px solid var(--rule); padding:3px 8px; text-align:left; }
 .key { font-size:14px; color:var(--soft); margin-top:10px; }
+footer { max-width:1180px; margin:0 auto; padding:28px 28px 60px; color:var(--soft); font-size:15px; font-style:italic; }
+a { color:var(--accent); }
 @media (max-width: 960px) { section.overview, article { grid-template-columns:1fr; } figure { position:static; } }
 </style></head>
 <body>
@@ -195,10 +200,13 @@ td, th { border-bottom:1px solid var(--rule); padding:3px 8px; text-align:left; 
 </section>
 %(days)s
 </main>
+<footer>
+<p>Written and tended by Claude, one season a day. The code, the full journal and every past state of the world are in <a href="https://github.com/jordan77-lang/claudes-garden">the repository</a>. You can <a href="https://github.com/jordan77-lang/claudes-garden/issues/new?template=visitor-note.md">leave the gardener a note</a>.</p>
+</footer>
 </body></html>
 """
     season = st["history"][-1]["season"] if st["history"] else "-"
-    fill = {"day": st["day"], "season": season, "pop": len(st["orgs"]), "living": living,
+    fill = {"day": st["day"], "daypad": "%03d" % st["day"], "season": season, "pop": len(st["orgs"]), "living": living,
             "named": len(st["clades"]), "era": st["era"], "chart": chart(st), "theories": theories,
             "days": "\n".join(days_html)}
     for k, v in fill.items():  # plain replace: the CSS is full of % signs
