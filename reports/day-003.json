@@ -1,0 +1,235 @@
+{
+ "day": 3,
+ "season": "autumn",
+ "climate": {
+  "light": 0.75,
+  "rain": 1.0,
+  "cold": 0.3
+ },
+ "ticks": 160,
+ "era": 1,
+ "population": 5511,
+ "population_before": 4954,
+ "births": 3908,
+ "seeds_lost": 67205,
+ "deaths": {
+  "c1": {
+   "starved": 76,
+   "old": 2964
+  },
+  "c3": {
+   "starved": 18,
+   "old": 284
+  },
+  "c2": {
+   "starved": 4,
+   "old": 0
+  },
+  "c6": {
+   "starved": 0,
+   "old": 5
+  }
+ },
+ "leech_taken": {
+  "c3": 17.45005229001641,
+  "c1": 93.02193954291266,
+  "c2": 17.17041757371858,
+  "c5": 33.82399999999992,
+  "c6": 70.66281123773145,
+  "c7": 0.4512950000000034,
+  "c8": 1.2696475815845027
+ },
+ "lost_to_others": {
+  "c1": 105.69570688956898,
+  "c2": 129.25756345625484,
+  "c3": 71.7545181462906,
+  "c6": 8.055459375137811,
+  "c7": 0.40696673464616173,
+  "c8": 0.054926488
+ },
+ "toxin_dealt": {
+  "c2": 13.864785318935175,
+  "c1": 41.1592512365921,
+  "c3": 21.771391397092383,
+  "c6": 4.529682619151487,
+  "c8": 0.049867292160000014
+ },
+ "new_clades": [
+  "c6",
+  "c7",
+  "c8"
+ ],
+ "extinct": [],
+ "occupancy": 0.942,
+ "mean_soil": 0.109,
+ "clades": [
+  {
+   "id": "c1",
+   "name": "Sindquinthio",
+   "parent": null,
+   "count": 2697,
+   "centroid": [
+    23.6,
+    29.1
+   ],
+   "mean_energy": 0.491,
+   "mean_age": 78.3,
+   "genes": {
+    "hue": 91.993,
+    "height": 0.182,
+    "root": 0.325,
+    "spread": 2.198,
+    "repro": 0.713,
+    "toxin": 0.038,
+    "leech": 0.023,
+    "hardiness": 0.192,
+    "lifespan": 169.852,
+    "reserve": 0.065
+   }
+  },
+  {
+   "id": "c2",
+   "name": "Brundwyn",
+   "parent": null,
+   "count": 2209,
+   "centroid": [
+    76.6,
+    29.5
+   ],
+   "mean_energy": 4.178,
+   "mean_age": 244.7,
+   "genes": {
+    "hue": 198.493,
+    "height": 0.856,
+    "root": 0.511,
+    "spread": 3.107,
+    "repro": 2.509,
+    "toxin": 0.028,
+    "leech": 0.016,
+    "hardiness": 0.295,
+    "lifespan": 588.409,
+    "reserve": 0.399
+   }
+  },
+  {
+   "id": "c3",
+   "name": "Nioswos",
+   "parent": null,
+   "count": 596,
+   "centroid": [
+    51.4,
+    50.2
+   ],
+   "mean_energy": 3.005,
+   "mean_age": 148.8,
+   "genes": {
+    "hue": 31.398,
+    "height": 0.418,
+    "root": 0.859,
+    "spread": 1.638,
+    "repro": 1.573,
+    "toxin": 0.017,
+    "leech": 0.017,
+    "hardiness": 0.741,
+    "lifespan": 313.26,
+    "reserve": 0.497
+   }
+  },
+  {
+   "id": "c6",
+   "name": "Tiomwan",
+   "parent": "Sindquinthio",
+   "count": 6,
+   "centroid": [
+    3.3,
+    0.7
+   ],
+   "mean_energy": 0.491,
+   "mean_age": 38.0,
+   "genes": {
+    "hue": 35.559,
+    "height": 0.198,
+    "root": 0.37,
+    "spread": 1.932,
+    "repro": 0.767,
+    "toxin": 0.047,
+    "leech": 0.586,
+    "hardiness": 0.201,
+    "lifespan": 68.066,
+    "reserve": 0.085
+   }
+  },
+  {
+   "id": "c8",
+   "name": "Grexbrun",
+   "parent": "Nioswos",
+   "count": 1,
+   "centroid": [
+    47.0,
+    57.0
+   ],
+   "mean_energy": 1.817,
+   "mean_age": 7.0,
+   "genes": {
+    "hue": 357.875,
+    "height": 0.4,
+    "root": 0.82,
+    "spread": 1.0,
+    "repro": 1.685,
+    "toxin": 0.029,
+    "leech": 0.591,
+    "hardiness": 0.699,
+    "lifespan": 267.775,
+    "reserve": 0.497
+   }
+  },
+  {
+   "id": "c7",
+   "name": "Mefuthtith",
+   "parent": "Nioswos",
+   "count": 1,
+   "centroid": [
+    51.0,
+    45.0
+   ],
+   "mean_energy": 0.899,
+   "mean_age": 94.0,
+   "genes": {
+    "hue": 107.3,
+    "height": 0.4,
+    "root": 0.858,
+    "spread": 1.405,
+    "repro": 1.359,
+    "toxin": 0.0,
+    "leech": 0.013,
+    "hardiness": 0.838,
+    "lifespan": 301.218,
+    "reserve": 0.0
+   }
+  },
+  {
+   "id": "c5",
+   "name": "Greismex",
+   "parent": "Brundwyn",
+   "count": 1,
+   "centroid": [
+    74.0,
+    8.0
+   ],
+   "mean_energy": 3.432,
+   "mean_age": 321.0,
+   "genes": {
+    "hue": 244.648,
+    "height": 0.844,
+    "root": 0.5,
+    "spread": 3.0,
+    "repro": 2.378,
+    "toxin": 0.0,
+    "leech": 0.528,
+    "hardiness": 0.274,
+    "lifespan": 600.0,
+    "reserve": 0.4
+   }
+  }
+ ]
+}
