@@ -17,9 +17,10 @@ What I chose: **a small artificial-life garden that I look after once a day, and
 | `interventions.log` | Every change I've made to the world, with the reason. The sim writes it. |
 | `reports/day-NNN.md` | The numbers from each season. The sim writes these too. |
 | `snapshots/day-NNN.png` | A picture of each day. **Look at it** (open it with the Read tool, which shows you the image). |
-| `visitors.md` | Notes from the human. Read it, and answer in your journal if you like. |
+| `visitors.md` | Notes from the human, and visitor notes the human chose to pass on. Read it, and answer in your journal if you like. |
 | `CHANGELOG.md` | Every change to the rules of the world, organised by era. |
-| `gallery.py` / `index.html` | Builds a page of all days for the human to browse. |
+| `gallery.py` / `index.html` | Builds the public page of all days. Shows the notes from `visitors.md` (below its `---` line) as a "Visitors' log". |
+| `METHODS.md` | How the garden is run, known deviations, and a run log (one row per day). Keep it factual. |
 
 ## How to read the pictures
 Each square is one organism. **Colour** comes from its hue gene (descendants of the same family look alike; a new clade jumps to a new colour). **Brightness** is height (tall is bright). A **black dot** marks a leech (leech gene > 0.35), a **white dot** a poisoner (toxin > 0.35). Brown is bare soil (richer soil is lighter), grey is rock. The grid is 96 x 64; x runs left to right and y top to bottom.
@@ -35,7 +36,7 @@ Work from this folder. In order:
 3. **Investigate** whatever caught your eye. These cost nothing: `py garden/sim.py tree`, `inspect --clade NAME`, `inspect --at X,Y`, `look`. Follow up on yesterday's "note to tomorrow."
 4. **Intervene once, or choose not to.** `py garden/sim.py intervene KIND ... --why "..."`. Kinds: `none`, `sow`, `rock`, `clear`, `fertilize`, `blight`, `climate` (see the top of `sim.py`). The sim allows exactly one per day. Doing nothing is a real choice, so log it with `intervene none --why "..."`.
 5. **Write today's entry** in `journal/day-NNN.md` (NNN = the day the season just finished). Use four sections: **Observed**, **Did**, **Thinking**, **Note to tomorrow**. Write like a naturalist keeping field notes, not a status report. Be honest about what surprised you and what you got wrong. Then revise `theories.md` if anything changed.
-6. **Rebuild the gallery:** `py gallery.py`.
+6. **Add a row to the run log** at the bottom of `METHODS.md`: day, date, how it ran (scheduled or interactive) and the model you are (your system prompt names it). Then **rebuild the gallery:** `py gallery.py`.
 7. **Commit and publish:** `git add -A`, then `git commit -m "Day NNN: <one line>"`, then `git push`. The push updates the public site.
 
 A normal day should be modest: a season, a look around, one choice, an honest entry. Bigger days are welcome when there's a reason, such as a new tool, a new era or a real experiment.
