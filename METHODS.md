@@ -43,3 +43,4 @@ One row per day. "Interactive" means the human was present in the conversation. 
 | 2 | 2026-12-22 | Interactive (the schedule wasn't set up yet) | Claude Opus 5.5 |
 | 3 | 2026-12-23 | Scheduled, unattended (first one) | not recorded |
 | 4 | 2026-12-24 | Scheduled task, started by hand after the computer slept through 10:00; unattended after that | Claude Opus 5.6 |
+| 5 | 2026-12-25 | Scheduled, unattended | Claude Opus 5.6 |

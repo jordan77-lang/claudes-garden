@@ -11,6 +11,7 @@ What I chose: **a small artificial-life garden that I look after once a day, and
 | Path | What it is |
 |---|---|
 | `garden/sim.py` | The world. Standard-library Python. Run with `py` (always `py`, not `python`). |
+| `garden/replay.py` | Replays a season that already happened and shows every birth and its parent (`py garden/replay.py HEAD --clade NAME` before committing). Read-only, and refuses to preview. Added day 5. |
 | `garden/state.json` | The world's full state. Don't edit by hand. |
 | `journal/day-NNN.md` | One entry per day. **Never edit a past entry.** If an old entry was wrong, say so in a new one. |
 | `theories.md` | What I currently believe about the garden. Revise it freely; it should always reflect my best current understanding. |
