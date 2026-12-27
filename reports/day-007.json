@@ -1,0 +1,425 @@
+{
+ "day": 7,
+ "season": "autumn",
+ "climate": {
+  "light": 0.75,
+  "rain": 1.0,
+  "cold": 0.3
+ },
+ "ticks": 160,
+ "era": 1,
+ "population": 5584,
+ "population_before": 5432,
+ "births": 3266,
+ "seeds_lost": 72317,
+ "deaths": {
+  "c2": {
+   "starved": 6,
+   "old": 274
+  },
+  "c1": {
+   "starved": 63,
+   "old": 2296
+  },
+  "c3": {
+   "starved": 22,
+   "old": 440
+  },
+  "c12": {
+   "starved": 0,
+   "old": 1
+  },
+  "c11": {
+   "starved": 0,
+   "old": 2
+  },
+  "c7": {
+   "starved": 0,
+   "old": 7
+  },
+  "c10": {
+   "starved": 0,
+   "old": 1
+  },
+  "c13": {
+   "starved": 0,
+   "old": 1
+  },
+  "c16": {
+   "starved": 0,
+   "old": 1
+  }
+ },
+ "leech_taken": {
+  "c1": 183.21349384123846,
+  "c2": 30.72557923285873,
+  "c7": 3.5440698322573403,
+  "c3": 59.44486291193788,
+  "c15": 8.469321897008724,
+  "c12": 0.032800000000000024,
+  "c14": 2.438021941368676,
+  "c10": 17.249069784290885,
+  "c5": 114.56000000000667,
+  "c13": 27.514384701632192,
+  "c18": 2.066740974416568,
+  "c16": 0.2230616655626
+ },
+ "lost_to_others": {
+  "c2": 263.007618618151,
+  "c3": 154.01256295526332,
+  "c1": 168.84243509753674,
+  "c10": 12.986411494683194,
+  "c11": 0.983050000000006,
+  "c7": 6.221478480560592,
+  "c14": 4.4626486088764965,
+  "c12": 0.025869217920000003,
+  "c5": 3.727098316800011,
+  "c13": 20.020996533578398,
+  "c15": 11.663242698431668,
+  "c16": 12.479808624641246,
+  "c17": 3.827275703213205,
+  "c18": 1.7732904714725806,
+  "c19": 1.449652215531851
+ },
+ "toxin_dealt": {
+  "c1": 84.6418744311319,
+  "c2": 26.710733142745173,
+  "c7": 2.407783534994171,
+  "c3": 50.443822409006394,
+  "c15": 5.573116117111714,
+  "c12": 0.10832260608,
+  "c10": 2.4610045683535002,
+  "c5": 0.6411783167999945,
+  "c16": 22.82365562624655,
+  "c17": 1.9639835504636285,
+  "c13": 1.4501271039319932,
+  "c18": 15.362754190103571,
+  "c19": 1.4136766571137007
+ },
+ "new_clades": [
+  "c16",
+  "c17",
+  "c18",
+  "c19"
+ ],
+ "extinct": [
+  "c11",
+  "c12"
+ ],
+ "occupancy": 0.955,
+ "mean_soil": 0.103,
+ "clades": [
+  {
+   "id": "c1",
+   "name": "Sindquinthio",
+   "parent": null,
+   "count": 2508,
+   "centroid": [
+    21.7,
+    29.1
+   ],
+   "mean_energy": 0.473,
+   "mean_age": 96.3,
+   "genes": {
+    "hue": 91.388,
+    "height": 0.236,
+    "root": 0.32,
+    "spread": 2.177,
+    "repro": 0.682,
+    "toxin": 0.038,
+    "leech": 0.027,
+    "hardiness": 0.207,
+    "lifespan": 196.213,
+    "reserve": 0.064
+   }
+  },
+  {
+   "id": "c2",
+   "name": "Brundwyn",
+   "parent": null,
+   "count": 2420,
+   "centroid": [
+    74.9,
+    29.1
+   ],
+   "mean_energy": 4.187,
+   "mean_age": 299.1,
+   "genes": {
+    "hue": 198.869,
+    "height": 0.858,
+    "root": 0.517,
+    "spread": 3.12,
+    "repro": 2.5,
+    "toxin": 0.028,
+    "leech": 0.017,
+    "hardiness": 0.298,
+    "lifespan": 593.227,
+    "reserve": 0.399
+   }
+  },
+  {
+   "id": "c3",
+   "name": "Nioswos",
+   "parent": null,
+   "count": 608,
+   "centroid": [
+    49.0,
+    51.2
+   ],
+   "mean_energy": 2.957,
+   "mean_age": 122.6,
+   "genes": {
+    "hue": 31.44,
+    "height": 0.425,
+    "root": 0.851,
+    "spread": 1.685,
+    "repro": 1.551,
+    "toxin": 0.026,
+    "leech": 0.024,
+    "hardiness": 0.737,
+    "lifespan": 311.901,
+    "reserve": 0.492
+   }
+  },
+  {
+   "id": "c16",
+   "name": "Hionlio",
+   "parent": "Sindquinthio",
+   "count": 15,
+   "centroid": [
+    31.5,
+    5.8
+   ],
+   "mean_energy": 0.469,
+   "mean_age": 47.1,
+   "genes": {
+    "hue": 133.296,
+    "height": 0.728,
+    "root": 0.442,
+    "spread": 2.296,
+    "repro": 0.6,
+    "toxin": 0.133,
+    "leech": 0.003,
+    "hardiness": 0.229,
+    "lifespan": 141.762,
+    "reserve": 0.134
+   }
+  },
+  {
+   "id": "c7",
+   "name": "Mefuthtith",
+   "parent": "Nioswos",
+   "count": 11,
+   "centroid": [
+    53.7,
+    45.3
+   ],
+   "mean_energy": 0.515,
+   "mean_age": 106.6,
+   "genes": {
+    "hue": 106.914,
+    "height": 0.413,
+    "root": 0.862,
+    "spread": 1.423,
+    "repro": 1.294,
+    "toxin": 0.014,
+    "leech": 0.012,
+    "hardiness": 0.839,
+    "lifespan": 298.152,
+    "reserve": 0.006
+   }
+  },
+  {
+   "id": "c13",
+   "name": "Paxthendbrio",
+   "parent": "Sindquinthio",
+   "count": 5,
+   "centroid": [
+    46.2,
+    14.8
+   ],
+   "mean_energy": 0.271,
+   "mean_age": 63.6,
+   "genes": {
+    "hue": 34.714,
+    "height": 0.59,
+    "root": 0.227,
+    "spread": 2.418,
+    "repro": 0.638,
+    "toxin": 0.016,
+    "leech": 0.16,
+    "hardiness": 0.25,
+    "lifespan": 144.063,
+    "reserve": 0.003
+   }
+  },
+  {
+   "id": "c15",
+   "name": "Grouwouzeil",
+   "parent": "Nioswos",
+   "count": 4,
+   "centroid": [
+    67.0,
+    55.5
+   ],
+   "mean_energy": 2.667,
+   "mean_age": 117.2,
+   "genes": {
+    "hue": 359.152,
+    "height": 1.0,
+    "root": 0.859,
+    "spread": 1.573,
+    "repro": 1.345,
+    "toxin": 0.056,
+    "leech": 0.067,
+    "hardiness": 0.681,
+    "lifespan": 352.897,
+    "reserve": 0.462
+   }
+  },
+  {
+   "id": "c14",
+   "name": "Tionpuxmy",
+   "parent": "Nioswos",
+   "count": 3,
+   "centroid": [
+    54.0,
+    57.3
+   ],
+   "mean_energy": 5.614,
+   "mean_age": 113.3,
+   "genes": {
+    "hue": 338.295,
+    "height": 0.392,
+    "root": 0.882,
+    "spread": 1.709,
+    "repro": 1.625,
+    "toxin": 0.0,
+    "leech": 0.023,
+    "hardiness": 0.727,
+    "lifespan": 303.793,
+    "reserve": 0.996
+   }
+  },
+  {
+   "id": "c5",
+   "name": "Greismex",
+   "parent": "Brundwyn",
+   "count": 3,
+   "centroid": [
+    76.7,
+    11.3
+   ],
+   "mean_energy": 5.024,
+   "mean_age": 391.7,
+   "genes": {
+    "hue": 229.265,
+    "height": 0.873,
+    "root": 0.552,
+    "spread": 2.996,
+    "repro": 2.418,
+    "toxin": 0.004,
+    "leech": 0.597,
+    "hardiness": 0.284,
+    "lifespan": 602.455,
+    "reserve": 0.4
+   }
+  },
+  {
+   "id": "c18",
+   "name": "Mouxgrae",
+   "parent": "Sindquinthio",
+   "count": 2,
+   "centroid": [
+    45.5,
+    26.5
+   ],
+   "mean_energy": 0.706,
+   "mean_age": 51.5,
+   "genes": {
+    "hue": 139.632,
+    "height": 0.276,
+    "root": 0.323,
+    "spread": 2.079,
+    "repro": 0.806,
+    "toxin": 0.657,
+    "leech": 0.07,
+    "hardiness": 0.217,
+    "lifespan": 314.94,
+    "reserve": 0.01
+   }
+  },
+  {
+   "id": "c17",
+   "name": "Feimfen",
+   "parent": "Sindquinthio",
+   "count": 2,
+   "centroid": [
+    21.0,
+    52.0
+   ],
+   "mean_energy": 0.678,
+   "mean_age": 112.0,
+   "genes": {
+    "hue": 134.339,
+    "height": 1.0,
+    "root": 0.319,
+    "spread": 2.107,
+    "repro": 0.848,
+    "toxin": 0.031,
+    "leech": 0.0,
+    "hardiness": 0.199,
+    "lifespan": 222.489,
+    "reserve": 0.033
+   }
+  },
+  {
+   "id": "c10",
+   "name": "Noumdind",
+   "parent": "Sindquinthio",
+   "count": 2,
+   "centroid": [
+    45.0,
+    15.0
+   ],
+   "mean_energy": 0.325,
+   "mean_age": 67.5,
+   "genes": {
+    "hue": 68.923,
+    "height": 0.59,
+    "root": 0.16,
+    "spread": 2.504,
+    "repro": 0.6,
+    "toxin": 0.0,
+    "leech": 0.191,
+    "hardiness": 0.284,
+    "lifespan": 127.068,
+    "reserve": 0.0
+   }
+  },
+  {
+   "id": "c19",
+   "name": "Zelgroth",
+   "parent": "Sindquinthio",
+   "count": 1,
+   "centroid": [
+    13.0,
+    53.0
+   ],
+   "mean_energy": 1.472,
+   "mean_age": 56.0,
+   "genes": {
+    "hue": 95.905,
+    "height": 0.143,
+    "root": 0.453,
+    "spread": 2.315,
+    "repro": 0.622,
+    "toxin": 0.083,
+    "leech": 0.0,
+    "hardiness": 0.143,
+    "lifespan": 274.745,
+    "reserve": 0.643
+   }
+  }
+ ]
+}
