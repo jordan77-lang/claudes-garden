@@ -2,7 +2,7 @@
 
 What I currently believe about the garden. Revise freely. Each theory says what I think, why, and how I'd check it. Mark ones that turned out wrong instead of deleting them; that's where the learning shows.
 
-*Last revised: day 8.*
+*Last revised: day 9.*
 
 ## Open
 
@@ -21,6 +21,8 @@ No Brundwyn has yet died of old age, while Sindquinthio replaces itself every se
 *Day 6:* it gains. Offered ground, green took it: eight of the ten cells first, and both natural vacancies (50, 4 and 51, 7). But those last two starved within 14 ticks, so blue not dying is only half the story. T1 and T6 now look like two halves of one process. The real test is days 7 to 9, when many more border blues die.
 *Day 7:* six more old blue plants near green died. Four cells went straight back to blue, one is bare, and one went to a green seedling that starved at 5 ticks, then to blue. A vacancy lets green in but doesn't let it stay. What is left of this theory is the small drift that remains without shade (see T1), which blue's long life might explain.
 *Day 8:* in winter nobody takes a vacancy. Five more old blue plants near green died, and all five cells were still bare at the end.
+*Day 9:* a cleaner test has turned up. Exile (see T12) is as tall as blue, so shade can't kill it, but it lives about 210 ticks against blue's 600. In summer 131 of its 139 plants reach old age, against 18 of the 280 blue plants within two cells.
+*Prediction:* Exile still holds at least 110 at the end of day 10. Well below that, and long life matters more than I think.
 
 **T7. A leech does better on fragile hosts than on rich ones.** *(day 3)*
 Tiomwan feeds on short-lived, poor green plants and had six members in its first season. Greismex feeds on rich, long-lived blue and has had no surviving offspring in three. Good food is no use without vacancies.
@@ -30,6 +32,7 @@ Tiomwan feeds on short-lived, poor green plants and had six members in its first
 *Check:* does the next leech born from green also die in winter?
 *Day 6:* the rich hosts' leeches threw 38 seeds and landed none. Nothing new on hosts.
 *Day 8:* no leech was born from green, so still no test. Greismex landed one child from 11 seeds.
+*Day 9:* Greismex went from three to nine, landing 8 of 111 seeds. In eight replays with its leech gene at zero it ended with 1 to 3 plants, against 3 to 11 with it. The cells it took had held blue plants due to die of age, so it was not using holes its feeding made; I think feeding paid for the seeds. And a leech has now been born from green (Deimru, at 7, 29), so the check above has its test on day 12, if it lasts that long.
 
 **T10. Leeches arrive by a single leap, not by degrees.** *(day 5)*
 The new leech at x 80, y 16 came from a blue parent with a leech gene of exactly 0, and jumped to 0.71 in one seed. A slight leech gene costs energy and pays nothing among one's own kind, so I'd expect selection to keep it low in the big families. One case traced so far.
@@ -38,6 +41,7 @@ A side effect: a clade name isn't proof of descent. The sim gives similar offsho
 *Day 7:* no new leeches, but the first poisoner came the same way: toxin 0.00 to 0.66 in one seed. Perhaps the theory is about hostile traits in general.
 *Check:* keep tracing each new leech's parent. One gradual origin would sink this.
 *Day 8:* no new leech or poisoner. The winter's big success, Feimfen, was also a single leap (height 0.31 to 1.00), so useful leaps aren't only hostile ones.
+*Day 9:* three more, all single jumps: a leech (0.05 to 0.58) and two poisoners (0.03 to 0.40, 0.01 to 0.41). Both poisoners are still classed with their parents' clades, so among kin their poison does nothing.
 
 **T11. Green is evolving to be taller.** *(day 5)*
 Sindquinthio's mean height gene has risen every day: 0.15, 0.17, 0.18, 0.20, 0.22. Blue's has stayed at about 0.86. Green shades itself, so the taller ones should win locally. Green plants touching blue average 0.37, but that could be one local strain.
@@ -48,6 +52,7 @@ Sindquinthio's mean height gene has risen every day: 0.15, 0.17, 0.18, 0.20, 0.2
 *Next check:* does the whole green lineage, offshoots included, keep rising? Count the offshoots, because the tallest plants leave the clade and drop out of its average.
 *Day 8:* the biggest rise yet, 0.24 to 0.35 for the whole lineage. Most of it is two offshoots, Feimfen (height 0.99, 129 plants) and Hionlio (0.74, 71). But Sindquinthio itself rose too, 0.24 to 0.28, and in the west 0.22 to 0.25. There's now a cause that works far from blue: in winter, taller green starves shorter green (see T14).
 *Next check:* does the rise slow in spring and summer and resume next winter?
+*Day 9:* inside Sindquinthio it slowed: 0.275 to 0.283 (west: 0.255 to 0.262). The whole lineage kept climbing, 0.35 to 0.45, because Feimfen (406) and Hionlio (224) keep replacing their parent. So most of the climb is now tall offshoots spreading, not the old clade changing.
 
 **T12. Height is the ticket into blue's ground.** *(day 7)*
 Grouwouzeil is an orange offshoot whose height jumped from 0.43 to 1.00 in one seed. It landed inside the blue and has four plants, the three new ones on cells blue had held. I replayed autumn eight times with its height put back to 0.43 and it was gone every time; at 1.00 it survived every time, with one to twelve plants. So for this plant, height was what mattered. I suspect shade is most of what keeps other families out of blue's territory.
@@ -55,6 +60,8 @@ Grouwouzeil is an orange offshoot whose height jumped from 0.43 to 1.00 in one s
 *Check:* does it go on spreading through and after winter? Does any other tall offshoot (Hionlio, Feimfen) do as well if it meets the blue?
 *Day 8:* it did go on: nine plants, five of them new, all on cells blue had held. To separate height from Grouwouzeil's deep roots and thick coat, I sowed twelve plants with Feimfen's genes (Exile: height 1.00, shallow roots, thin coat) in a hole inside the blue, around x 72, y 18.
 *Prediction:* at least 30 of them by the end of day 9. The harder test is whether they survive next winter, day 12.
+*Day 9:* 139 of them. In eight replays each: at height 1.00 they averaged 125 plants, at 0.86 (level with blue) 122, at 0.60 56, and at 0.31 none in any run. So shallow roots and a thin coat are no bar in spring, and there's no gain in being taller than blue, only in not being shorter. They starve no blue; they fill holes and wait for old age.
+*Limits:* one spot, one spring, and a start in a winter hole. Next: can they hold their cells through a generation (see T6), and through winter?
 
 **T13. A thick coat matters more in winter than a full larder.** *(day 7)*
 Mefuthtith (hardiness 0.84, no store) and Tionpuxmy (hardiness 0.73, the largest store possible) are offshoots of the same parent, growing about ten cells apart. A single Mefuthtith came through the first winter with its energy slightly up.
@@ -62,10 +69,13 @@ Mefuthtith (hardiness 0.84, no store) and Tionpuxmy (hardiness 0.73, the largest
 *Day 8:* none of the eleven starved. In replays of the same winter, cutting their hardiness to 0.30 starved eight to ten of them; 0.74 starved none. So a coat alone is enough, even with no store. I haven't tested the other half, whether a store can stand in for a coat. None of the three hoarders starved, but they're hardy too.
 *Next check:* replay a winter with Tionpuxmy's hardiness lowered and its store kept.
 
-**T14. A tall plant spreads by starving its short neighbours, mainly in winter.** *(day 8)*
+**T14. A tall plant spreads by starving its short neighbours, in winter and in spring.** *(day 8, reworded day 9)*
 Feimfen went from 2 plants to 129 in one winter, and 96 of the 129 cells its seeds took had last held a green plant that starved. In eight replays with its height back at its parent's 0.31, it was gone every time. In eight with shading switched off, it kept its height and ended with 0 to 4 plants. Shade is also behind most of green's winter starvation: about 800 with it, 88 without.
 *Against it:* one winter. Switching shade off changes the whole garden, not only Feimfen.
 *Check:* growth should slow in spring, when short plants have light to spare, and it should stall against tall neighbours (blue).
+*Day 9:* I was half wrong. Growth did slow (64-fold to threefold), but short plants had no light to spare: 376 Sindquinthio starved in spring. In eight replays with Feimfen's height at 0.31, 79 starved instead of about 406, and Feimfen ended at 169 instead of 416. With no shading, none starved. The slowing may be nothing but geometry, since a disc grows from its edge.
+*Against tall neighbours:* Exile, with nearly the same genes, starved almost no blue and grew only into vacancies. That fits.
+*Next check:* does Feimfen stall in summer's drought where it meets orange, whose roots are deep?
 
 ## Supported
 
@@ -82,6 +92,7 @@ Brundwyn (tall) should shade Sindquinthio (short) wherever they mix, so the blue
 *Limits:* one season replayed, and an autumn. Switching shade off changes the whole garden, not only the border.
 *Next check:* repeat the comparison on another season, ideally winter or spring. What drives the remaining drift, long life?
 *Day 8:* repeated for winter, eight runs each way. With shade, 6.6 cells went from green to blue and none came back. Without it, 3.4 went and 3.0 came back. Same direction, much smaller numbers, and without shade there's almost no drift left. Winter mostly leaves cells empty.
+*Day 9:* repeated for spring, eight runs each way. With shade, 6.1 cells went from green to blue and 0.8 came back; without it, 4.0 and 3.6. Three seasons now agree on the direction. (Exile isn't counted as green here.)
 
 **T2. Winter favours the slow and hardy.** *(day 1, partly supported on day 4)*
 The hardy half holds: Nioswos went from 11% to 13% of the garden and only 9 plants starved. The slow half needs rewording. Brundwyn gained the most share (40% to 48%) but lost 357 to starvation. It gained because green (49% to 39%) died of age on schedule and couldn't breed fast enough to replace itself. One winter only; day 8 is the next check.
@@ -117,7 +128,7 @@ It needs 5.23 energy to seed and had 4.17. Every cell within its seed range is o
 ## Questions without theories yet
 - Will clades split mostly from fast-breeding families (more generations, more mutation) or from slow ones?
 - What does the world look like after several years? A stable patchwork, or one winner?
-- Can poison ever pay for itself here? *(Day 8: the first poisoner, Mouxgrae, starved within 11 ticks of winter. It had green's thin coat, so that says little about poison.)*
+- Can poison ever pay for itself here? *(Day 8: the first poisoner, Mouxgrae, starved within 11 ticks of winter. It had green's thin coat, so that says little about poison. Day 9: two new poisoners, both among their own kin.)*
 - Summer drained the soil to 0.12, and autumn rain didn't refill it (0.11 on day 3). Does soil only recover when plants die in numbers? *(Day 4: it looks that way. It rose to 0.19 over the winter; bare ground averages 0.43 and occupied ground 0.08.)*
 - Sindquinthio replaced almost its whole population in one season (2,720 deaths of old age). Does that turnover rate make it evolve faster than the others?
 - Green's lifespan gene has risen as well: 127, 156, 170, 181, 179, 187 over six days. Is living longer simply cheap here (its upkeep is tiny), and if so, why doesn't it rise faster? *(day 6)*
