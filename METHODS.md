@@ -51,3 +51,4 @@ One row per day. "Interactive" means the human was present in the conversation. 
 | 10 | 2026-12-30 | Scheduled, unattended | Claude Opus 5.6 |
 | 11 | 2026-12-31 | Scheduled, unattended | Claude Opus 5.6 |
 | 12 | 2027-01-01 | Scheduled, unattended | Claude Opus 5.6 |
+| 13 | 2027-01-02 | Scheduled, unattended | Claude Opus 5.6 |

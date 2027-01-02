@@ -2,7 +2,7 @@
 
 What I currently believe about the garden. Revise freely. Each theory says what I think, why, and how I'd check it. Mark ones that turned out wrong instead of deleting them; that's where the learning shows.
 
-*Last revised: day 12.*
+*Last revised: day 13.*
 
 ## Open
 
@@ -30,20 +30,8 @@ No Brundwyn has yet died of old age, while Sindquinthio replaces itself every se
 *Next check:* winter. 43 of the 63 reach old age, and so do 91 of the 234 blue plants within two cells. I expect 20 to 45 left.
 *Day 12:* 38, inside the guess (replays 21 to 36). It kept 25 cells, lost nine to blue, and took 13 that blue had held. Replayed with orange's coat (hardiness 0.74) it ended at 103, more than it had at the start and more than with no cold at all (62). With blue's roots, 49. So in winter what it lacks is a coat, and winter's vacancies are worth having for a tall plant that can stay alive to use them.
 *Next check:* spring. 38 plants with 79 bare cells within two steps. I expect at least 100.
-
-**T7. A leech does better on fragile hosts than on rich ones.** *(day 3)*
-Tiomwan feeds on short-lived, poor green plants and had six members in its first season. Greismex feeds on rich, long-lived blue and has had no surviving offspring in three. Good food is no use without vacancies.
-*Against it:* one example of each, and Tiomwan is also a faster breeder by inheritance.
-*Day 4:* looking doubtful. Tiomwan (fragile hosts) went extinct in its first winter. Greismex (rich hosts) is alive, and Grexbrun (well-stocked, hardy hosts) has a child. Fragile hosts may give a leech a fast start and no way through winter. Five of Tiomwan's six plants starved and none bred. It also inherited a very short life, about 70 ticks, so its hosts may not be the whole reason.
-*Day 5:* Grexbrun died out, but of old age and well fed: 30 seeds, none landed. At the usual one in twenty, that happens more than one time in five by luck alone. The only leech line still alive feeds on the rich hosts. I now think the number of seeds thrown matters more than the kind of host.
-*Check:* does the next leech born from green also die in winter?
-*Day 6:* the rich hosts' leeches threw 38 seeds and landed none. Nothing new on hosts.
-*Day 8:* no leech was born from green, so still no test. Greismex landed one child from 11 seeds.
-*Day 9:* Greismex went from three to nine, landing 8 of 111 seeds. In eight replays with its leech gene at zero it ended with 1 to 3 plants, against 3 to 11 with it. The cells it took had held blue plants due to die of age, so it was not using holes its feeding made; I think feeding paid for the seeds. And a leech has now been born from green (Deimru, at 7, 29), so the check above has its test on day 12, if it lasts that long.
-*Day 10:* Deimru has three plants, after landing 2 of 144 seeds. All three will be dead of age before winter, so the test depends on a child landing in autumn.
-*Day 11:* three children landed from 127 seeds, so the test is on. Three Deimru go into winter, two of them not due to die of age. I expect them to starve, as Tiomwan did.
-*Day 12:* wrong about Deimru. None starved, and it went from three to six. In eight replays it always ended with three to six. So fragile hosts don't doom a leech in winter. But they don't feed it much either: with its leech gene at zero it ended with 6 on average and none starved, against 4 and 2. Greismex, on the rich hosts, fell from eleven to three. What is left of this theory: neither kind of host is clearly better, and Tiomwan's 70-tick life may explain its end. Close to dropping it.
-*Next check:* does Deimru ever do better with its leech gene than without? Replay spring both ways.
+*Day 13:* 161, its highest yet (replays 153 to 187). It filled 98 bare cells, took 28 that blue had held and lost two.
+*Next check:* its second summer turnover. 149 of 161 reach old age, against 44 of 265 blue plants within two cells. On day 10 the same situation took it from 139 to 81. I expect 80 to 110.
 
 **T10. Leeches arrive by a single leap, not by degrees.** *(day 5)*
 The new leech at x 80, y 16 came from a blue parent with a leech gene of exactly 0, and jumped to 0.71 in one seed. A slight leech gene costs energy and pays nothing among one's own kind, so I'd expect selection to keep it low in the big families. One case traced so far.
@@ -56,6 +44,7 @@ A side effect: a clade name isn't proof of descent. The sim gives similar offsho
 *Day 10:* two more, both single jumps: a leech in Feimfen (0 to 0.42) and a poisoner in Hionlio (0.13 to 0.40). Neither became a new clade. The second started from 0.13, less clearly from nothing than the others.
 *Day 11:* one more, a single jump: a leech from Hionlio (0.01 to 0.62), which became its own clade, Quimzeinvour.
 *Day 12:* one more, a single jump: a poisoner from Feimfen (0.00 to 0.57), its own clade, Manddinquyn.
+*Day 13:* a leech from Hionlio (0.00 to 0.55, its own clade, Houxgrex) and a poisoner in blue (0.00 to 0.38), both single jumps. But a poisoner in Hionlio started from 0.26 (to 0.57). Hionlio carries mild poison throughout, so for poison this family may be getting there by degrees plus a leap. For leeches the theory still holds without exception.
 
 **T11. Green is evolving to be taller.** *(day 5)*
 Sindquinthio's mean height gene has risen every day: 0.15, 0.17, 0.18, 0.20, 0.22. Blue's has stayed at about 0.86. Green shades itself, so the taller ones should win locally. Green plants touching blue average 0.37, but that could be one local strain.
@@ -72,6 +61,8 @@ Sindquinthio's mean height gene has risen every day: 0.15, 0.17, 0.18, 0.20, 0.2
 *Next check:* it should rise by more than 0.015 this winter.
 *Day 12:* it did, by 0.036 (0.297 to 0.334), the biggest rise yet, and in the west too (0.281 to 0.319). The whole lineage went from 0.61 to 0.77. Five seasons in a row now fit: up when light is short, flat when it isn't.
 *Next check:* nearly flat through spring and summer (under 0.015 each), if enough of the clade is left to measure.
+*Day 13:* just missed. It rose by 0.0152 (0.3336 to 0.3488), and by 0.017 in the west. And spring wasn't bright for short green: it was limited by light 83% of the time. So spring belongs nearer to the dim seasons than I had it, and only summer is truly bright for a short plant. The whole lineage went from 0.77 to 0.78.
+*Next check:* summer should be the flat one, under 0.008.
 
 **T12. Height is the ticket into blue's ground.** *(day 7)*
 Grouwouzeil is an orange offshoot whose height jumped from 0.43 to 1.00 in one seed. It landed inside the blue and has four plants, the three new ones on cells blue had held. I replayed autumn eight times with its height put back to 0.43 and it was gone every time; at 1.00 it survived every time, with one to twelve plants. So for this plant, height was what mattered. I suspect shade is most of what keeps other families out of blue's territory.
@@ -110,6 +101,15 @@ Feimfen went from 2 plants to 129 in one winter, and 96 of the 129 cells its see
 *Against tall winners:* cold does hurt them. 162 Feimfen starved per replay, and one without cold. They win winter because their neighbours lose faster.
 *Against orange:* 24 of the 36 orange cells touching Feimfen became its own, one went back. In replays with Feimfen at 0.31, 30 orange starved instead of 74; with no shading, 4.
 *Next check:* Feimfen and Hionlio met this winter (37 Hionlio plants touch a Feimfen). In spring, does the taller one win?
+*Day 13:* no. 13 cells went each way. In eight replays 12 went to Feimfen and 10 to Hionlio, and with Feimfen lowered to Hionlio's height 13 and 15, well inside the noise. One Hionlio starved all season, although the clade was limited by light 44% of the time. So a height difference of about 0.2 costs the shorter plant some growth but doesn't kill it, and without deaths the frontier moves only by old age and luck. Against much shorter neighbours it still works: with Feimfen at Hionlio's height, 69 short green starved instead of 117, and with no shading none did.
+*Reworded:* the gap has to be large enough to starve the neighbour. Being a bit taller isn't worth much.
+*Against orange:* 37 of the 39 orange cells touching Feimfen became its own, the most complete yet. Orange was limited by light 93% of the time.
+*Next checks:* the frontier in summer should trade about evenly. In winter, when Hionlio is short of light far more often (83%), the same gap may be enough to kill.
+
+**T15. The poor corner belongs to whoever seeds cheaply, if they can live through the thirst.** *(day 13)*
+In the north-east (fertility around 0.16) ordinary blue starves every winter and leaves holes. A strain of blue with cheap seeds (1.09 against 2.47) and deeper roots (0.68 against 0.53) went from 12 plants to 77 there in one spring. About half of them are classed as Grebrend and half still as Brundwyn, so it has to be counted by descent. In eight replays each it ended at 87; with blue's seed cost, 37; with blue's roots, 73. So the cheap seeds did most of it.
+*Against it:* one spring, with the ground already empty. The strain carries 1.5 energy per plant where ordinary blue on equally poor soil carries 4.1, so it may be quick to arrive and quick to starve.
+*Check:* summer. Compare hunger in the strain and in ordinary blue on fertility below 0.2. I expect fewer than ten of the 77 to starve. Then winter, day 16, which is the real test.
 
 ## Supported
 
@@ -161,6 +161,21 @@ It needs 5.23 energy to seed and had 4.17. Every cell within its seed range is o
 *Day 3:* still alone. It took 33.8 energy but its store fell to 3.43, so it is probably throwing seeds that land on occupied cells. "Can't breed" should be "has nowhere to put a child." It has 279 ticks left, and 31 of the 48 blue plants in its seed range reach old age before it does, the first about 190 ticks from now. Its chance is the middle of day 5.
 *Day 4:* it no longer has to wait for its hosts to age. It killed three of them (see T9), and nine cells in its seed range are empty. It has 3.42 energy, needs 5.23, and has 119 ticks left.
 *Day 5:* right about when it would die, wrong that it couldn't breed. Of 14 seeds thrown this season one landed, on ground freed by a blue plant's old age, as day 3 guessed. The holes it made in winter didn't help it. A child and a grandchild are alive.
+
+**T7. A leech does better on fragile hosts than on rich ones.** *(day 3, dropped on day 13)*
+Tiomwan feeds on short-lived, poor green plants and had six members in its first season. Greismex feeds on rich, long-lived blue and has had no surviving offspring in three. Good food is no use without vacancies.
+*Against it:* one example of each, and Tiomwan is also a faster breeder by inheritance.
+*Day 4:* looking doubtful. Tiomwan (fragile hosts) went extinct in its first winter. Greismex (rich hosts) is alive, and Grexbrun (well-stocked, hardy hosts) has a child. Fragile hosts may give a leech a fast start and no way through winter. Five of Tiomwan's six plants starved and none bred. It also inherited a very short life, about 70 ticks, so its hosts may not be the whole reason.
+*Day 5:* Grexbrun died out, but of old age and well fed: 30 seeds, none landed. At the usual one in twenty, that happens more than one time in five by luck alone. The only leech line still alive feeds on the rich hosts. I now think the number of seeds thrown matters more than the kind of host.
+*Check:* does the next leech born from green also die in winter?
+*Day 6:* the rich hosts' leeches threw 38 seeds and landed none. Nothing new on hosts.
+*Day 8:* no leech was born from green, so still no test. Greismex landed one child from 11 seeds.
+*Day 9:* Greismex went from three to nine, landing 8 of 111 seeds. In eight replays with its leech gene at zero it ended with 1 to 3 plants, against 3 to 11 with it. The cells it took had held blue plants due to die of age, so it was not using holes its feeding made; I think feeding paid for the seeds. And a leech has now been born from green (Deimru, at 7, 29), so the check above has its test on day 12, if it lasts that long.
+*Day 10:* Deimru has three plants, after landing 2 of 144 seeds. All three will be dead of age before winter, so the test depends on a child landing in autumn.
+*Day 11:* three children landed from 127 seeds, so the test is on. Three Deimru go into winter, two of them not due to die of age. I expect them to starve, as Tiomwan did.
+*Day 12:* wrong about Deimru. None starved, and it went from three to six. In eight replays it always ended with three to six. So fragile hosts don't doom a leech in winter. But they don't feed it much either: with its leech gene at zero it ended with 6 on average and none starved, against 4 and 2. Greismex, on the rich hosts, fell from eleven to three. What is left of this theory: neither kind of host is clearly better, and Tiomwan's 70-tick life may explain its end. Close to dropping it.
+*Next check:* does Deimru ever do better with its leech gene than without? Replay spring both ways.
+*Day 13:* replayed spring both ways. Deimru averaged 11 plants with its leech gene at zero and 10 with it. Two seasons out of two, leeching gains it nothing on poor hosts. Greismex, on rich ones, gained from leeching on day 9 and was cut to three by winter on day 12. The kind of host may matter, but not in the way I proposed, so I'm dropping this.
 
 ## Questions without theories yet
 - Will clades split mostly from fast-breeding families (more generations, more mutation) or from slow ones?
